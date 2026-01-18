@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Собираем ПК</title>
+    <script src="https://cdn.jsdelivr.net/npm/seamless-scroll-polyfill@latest"></script>
+    <script src="./js/accordion.js" defer></script>
+    <script src="./js/modal.js" defer></script>
+    <script src="./js/SmoothScroll.js" defer></script>
+    <script src="./js/timer.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header__wrap">
+            <a href="#" class="header__logo">
+                <img src="img/logo.svg" alt="">
+            </a>
+            <div class="header__menu">
+                <nav class="header__nav block-center-horis">
+                    <a href="#work">¿Qué hacemos?</a>
+                    <a href="#process">Proceso de trabajo</a>
+                    <a href="#command">Equipo</a>
+                </nav>
+                <button class="button header__button">Acceder al área personal</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="main-display">
+            <div class="container">
+                <h1 class="main-display__header">Montamos tu PC gaming según tu presupuesto</h1>
+                <div class="timer main-display__timer">
+                    <div class="timer__item block-center">
+                        <div class="timer__count timer__days">18</div>
+                        <div class="timer__text">Días</div>
+                    </div>
+                    <div class="timer__item block-center">
+                        <div class="timer__count timer__hours">18</div>
+                        <div class="timer__text">Horas</div>
+                    </div>
+                    <div class="timer__item block-center">
+                        <div class="timer__count timer__minutes">18</div>
+                        <div class="timer__text">Minutos</div>
+                    </div>
+                    <div class="timer__item block-center">
+                        <div class="timer__count timer__seconds">18</div>
+                        <div class="timer__text">Segundos</div>
+                    </div>
+                </div>
+            </div>
+            <div class="main-display__background">
+                <img src="img/main-screen__bgc.jpg" alt="">
+            </div>
+        </section>
+
+        <div class="course">
+            <div class="container">
+                <div class="course__wrap">
+                    <div class="course-button__wrap">
+                        <button class="button course__button">Solicitar curso</button>
+                    </div>
+                    <div class="course__counter">
+                        <div class="course__counter-line">
+                            <span>Total de alumnos:</span>
+                            <span class="course__number">200</span>
+                        </div>
+                        <div class="course__counter-line">
+                            <span>Han hecho curso con éxito:</span>
+                            <span class="course__number">190</span>
+                        </div>
+                    </div>
+                    <div class="course__progress">
+                        <div class="course__progress-label">
+                            <span>Ingresos generados por los alumnos:</span>
+                            <span class="course__number">400 000₽</span>
+                        </div>
+                        <div class="course__progress-element">
+                            <progress min="0" max="1000000" value="400000" />
+                        </div>
+                        <div class="course__progress-minmax">
+                            <span>0₽</span>
+                            <span>1 000 000₽</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="work" id="work">
+            <div class="container">
+                <div class="work__wrap">
+                    <div class="work__img">
+                        <img src="img/work__img.png" alt="">
+                    </div>
+                    <div class="work__text">
+                        <h2 class="work__header">¿En qué nos dedicamos?</h2>
+                        <div class="work__description">Te ayudamos a ahorrar hasta un 40% en el costo de una computadora gaming sin sacrificar rendimiento. Seleccionamos los mejores componentes y los compramos directamente a nuestros proveedores o fabricantes para que puedas ahorrar. Montamos computadoras potentes que te permitirán jugar los juegos más exigentes y trabajar sin problemas.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="process" id="process">
+            <div class="container">
+                <div class="process__wrap">
+                    <div class="process__title block-center-horis">
+                        <div class="process__img">
+                            <img src="img/process-img.svg" alt="">
+                        </div>
+                        <h2 class="process__header">Etapas de trabajo</h2>
+                    </div>
+                    <div class="process__description">Te explicamos en detalle cómo es todo el proceso: desde la solicitud inicial hasta la entrega de tu equipo.</div>
+                    <div class="process__columns">
+                        <div class="process__item">
+                            <div class="process__work">Solicitud</div>
+                            <div class="process__text">Recibimos tu solicitud y nos ponemos en contacto contigo para aclarar todos los detalles y entender exactamente qué esperas de tu futuro ordenador.</div>
+                        </div>
+                        <div class="process__item">
+                            <div class="process__work">Selección</div>
+                            <div class="process__text">Tras el pago, seleccionamos los componentes que ofrecen el máximo rendimiento según tus necesidades. Los pedimos directamente a nuestros proveedores oficiales.</div>
+                        </div>
+                        <div class="process__item">
+                            <div class="process__work">Montaje</div>
+                            <div class="process__text">Montamos el ordenador, realizamos una primera диагностика, instalamos el sistema operativo y todos los controladores necesarios para su correcto funcionamiento.</div>
+                        </div>
+                        <div class="process__item">
+                            <div class="process__work">Entrega</div>
+                            <div class="process__text">Te entregamos el ordenador en el plazo acordado, realizamos las pruebas finales contigo, y firmamos la documentación de trabajo realizado y garantía.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="program">
+            <div class="container">
+                <div class="program__image">
+                    <img src="./img/program.svg" alt="">
+                </div>
+                <h2 class="program__header">Programa de formación</h2>
+                <p class="program__description">Más del 90 % de los alumnos completaron el curso completo y consiguieron montar su primer ordenador.</p>
+                <div class="program__content">
+                    <div class="program-line">
+                        <div class="program-line__content">
+                            <h3 class="program-line__title">Semana 1.</h3>
+                            <p class="program-line__descr active">
+                                Fundamentos del PC
+                            </p>
+                        </div>
+                        <div class="program-line__content">
+                            <h3 class="program-line__title">Semana 2.</h3>
+                            <p class="program-line__descr">
+                                Procesador, placa base y memoria RAM
+                            </p>
+                        </div>
+                    </div>
+                    <div class="program-line">
+                        <div class="program-line__content">
+                            <h3 class="program-line__title">Semana 3.</h3>
+                            <p class="program-line__descr">
+                                Tarjeta gráfica y almacenamiento
+                            </p>
+                        </div>
+                        <div class="program-line__content">
+                            <h3 class="program-line__title">Semana 4.</h3>
+                            <p class="program-line__descr">
+                                Fuente de alimentación y refrigeración
+                            </p>
+                        </div>
+                    </div>
+                    <div class="program-line">
+                        <div class="program-line__content">
+                            <h3 class="program-line__title">Semana 5.</h3>
+                            <p class="program-line__descr">
+                                Montaje del ordenador
+                            </p>
+                        </div>
+                        <div class="program-line__content">
+                            <h3 class="program-line__title">Semana 6.</h3>
+                            <p class="program-line__descr">
+                                Software, pruebas y optimización
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="command" id="command">
+            <div class="container">
+                <div class="process__title command__title">
+                    <div class="process__img command__img-title">
+                        <img src="img/comand.svg" alt="">
+                    </div>
+                    <h2 class="process__header">Nuestro equipo</h2>
+                </div>
+                <div class="command__wrap">
+                    <div class="command__item block-center-horis">
+                        <div class="command__img">
+                            <img src="img/com-1.png" alt="">
+                        </div>
+                        <h3 class="command__name">ЕEvgueni Petrov</h3>
+                        <div class="command__profession">Especialista en tarjetas gráficas</div>
+                        <button class="button command__button">Biografía</button>
+                    </div>
+                    <div class="command__item block-center-horis">
+                        <div class="command__img">
+                            <img src="img/com-2.png" alt="">
+                        </div>
+                        <h3 class="command__name">Alexéi Kozlov</h3>
+                        <div class="command__profession">Especialista en tarjetas gráficas</div>
+                        <button class="button command__button">Biografía</button>
+                    </div>
+                    <div class="command__item block-center-horis">
+                        <div class="command__img">
+                            <img src="img/com-3.png" alt="">
+                        </div>
+                        <h3 class="command__name">Dmitri Ivanov</h3>
+                        <div class="command__profession">Especialista en tarjetas gráficas</div>
+                        <button class="button command__button">Biografía</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="assembly">
+            <div class="container">
+                <div class="assembly__wrap block-center-horis">
+                    <h2 class="assembly__header">Encarga tu montaje a medida</h2>
+                    <div class="assembly__description">Nos pondremos en contacto contigo para concretar todos los detalles de tu pedido.</div>
+                    <button class="button assembly__button  modal__button">Solicitud de montaje</button>
+                    <div class="assembly__socials">
+                        <div class="assembly__item block-center">
+                            <img src="img/vk.svg" alt="">
+                        </div>
+                        <div class="assembly__item block-center">
+                            <img src="img/ytb.svg" alt="">
+                        </div>
+                        <div class="assembly__item block-center">
+                            <img src="img/fb.svg" alt="">
+                        </div>
+                        <div class="assembly__item block-center">
+                            <img src="img/inst.svg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <form action="#" class="modal block-center">
+        <div class="modal__inner">
+            <div class="modal__header">Solicitud de montaje de PC</div>
+            <div class="modal__subheader">Nos pondremos en contacto contigo para comentar los detalles del encargo.</div>
+            <div class="modal__elements block-center-horis">
+                <div class="modal__input">
+                    <input type="text" class="modal__input">
+                </div>
+                <div class="modal__input">
+                    <input type="tel" class="modal__input">
+                </div>
+                <div class="modal__input">
+                    <input type="email" class="modal__input">
+                </div>
+                <button type="button" class="button modal__button">Enviar</button>
+            </div>
+        </div>
+    </form>
+</body>
+
+</html>
