@@ -8,7 +8,7 @@ let interval
 
 const updateTimer = () => {
     const date = new Date()
-    const dateDeadline = new Date('05 january 2026').getTime()
+    const dateDeadline = new Date('01 april 2026').getTime()
     const timeRemaining = (dateDeadline - date) / 1000
 
     const days = Math.floor(timeRemaining / 60 / 60 / 24)
@@ -36,6 +36,7 @@ const updateTimer = () => {
 }
 updateTimer()
 interval = setInterval(updateTimer, 500)
+
 
 
 
